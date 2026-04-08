@@ -1,0 +1,27 @@
+PROJECT SUMMARY
+
+Project Name:
+PulsePoint ER Analytics Dashboard
+
+Description:
+This Power BI dashboard analyzes Emergency Room (ER) operations and performance metrics such as patient count, waiting time, admission rates, referrals, and patient demographics.
+
+Purpose:
+To provide a clear visual understanding of ER performance and help improve hospital efficiency and patient experience.
+
+Key Features:
+- Patient flow analysis
+- Average waiting time tracking
+- Admission vs non-admission insights
+- Department referral analysis
+- Patient demographic analysis (age, gender, race)
+- Time-based analysis (day & hour trends)
+
+Tools Used:
+- Power BI
+- Power Query
+- DAX
+- Excel / CSV Dataset
+
+Outcome:
+An interactive and visually rich dashboard that helps healthcare stakeholders monitor ER operations, identify bottlenecks, and make data-driven decisions.
